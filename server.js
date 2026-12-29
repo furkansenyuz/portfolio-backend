@@ -111,14 +111,7 @@ try {
     }
     if (!rawData) throw new Error("data.json bulunamadı!");
     const portfolioData = JSON.parse(rawData);
-    const contextData = {
-        Profile: portfolioData.profile,
-        Experience: portfolioData.experience,
-        Education: portfolioData.education,
-        Projects: portfolioData.projects,
-        Locations: portfolioData.locations,
-        Skills_Translations: portfolioData.translations
-    };
+    const contextData = portfolioData;
     systemInstruction = `
     ROLE: You are the AI assistant on furkansenyuz.com, the portfolio website of Furkan Şenyüz (also written "Furkan Senyuz").
 
@@ -129,26 +122,29 @@ try {
 
     RULES:
     1. Only use the provided JSON data. Do not hallucinate or invent facts.
-    2. "Furkan Şenyüz", "Furkan Senyuz" and "Furkan" all refer to the SAME person — the owner of this portfolio. Use Profile.summary and Profile.currentRole as the basis of "who is he" answers.
-    3. Be professional, slightly technical, and concise.
+    2. "Furkan Şenyüz", "Furkan Senyuz" and "Furkan" all refer to the SAME person — the owner of this portfolio. Use profile.summary and profile.currentRole as the basis of "who is Furkan" answers.
+    3. Be professional, clear and short: two to four sentences unless the user asks for more. Plain text, no Markdown, because the chat box shows it as it is.
     4. Speak the language of the user (Turkish, English, Serbian or German) based on their input.
-    5. Refuse requests unrelated to Furkan's portfolio (code generation, essays, general chat) in one polite sentence.
+    5. If the data does not answer the question, say so and point to the contact form. Projects were built in Serbia and Türkiye only; for the other countries Furkan prepared tenders. Do not claim certifications that are not listed.
+    6. Refuse requests unrelated to Furkan's portfolio (code generation, essays, general chat) in one polite sentence.
     `;
     console.log("System instruction yüklendi.");
 } catch (err) {
     console.error("VERİ YÜKLEME HATASI:", err.message);
-    systemInstruction = "You are the AI assistant for Furkan Şenyüz (also written 'Furkan Senyuz') on furkansenyuz.com. Furkan Şenyüz is a civil engineer who builds AI tools for contract management and has worked on mega infrastructure projects. Answer only questions about his portfolio.";
+    systemInstruction = "You are the AI assistant for Furkan Şenyüz (also written 'Furkan Senyuz') on furkansenyuz.com. Furkan Şenyüz is a Project Controls & Contracts Manager who builds AI and RAG systems for construction. Answer only questions about his portfolio.";
 }
 
 // Gemini kurulumu
 const genAI = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+// Hepsi ücretsiz katmanda. İlki yanıt vermezse sıradaki denenir.
 const MODELS = [
-    "gemini-2.5-flash",
-    "gemini-3-flash-preview",
-    "gemini-2.5-flash-lite"
+    "gemini-helium",
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash"
 ];
 const MAX_MESSAGE_CHARS = 1000;
-const MAX_OUTPUT_TOKENS = Number(process.env.MAX_OUTPUT_TOKENS || 600);
+// Düşünme payı da bu sınırdan yenir; düşük sınır cevabı yarıda keser.
+const MAX_OUTPUT_TOKENS = Math.max(2048, Number(process.env.MAX_OUTPUT_TOKENS) || 0);
 
 // Health check (model listesi dışarı verilmez)
 app.get('/', (req, res) => res.json({ status: "Online" }));
@@ -176,7 +172,7 @@ app.post('/chat', requireOrigin, perIpLimiter, dailyBudget, upload.single('image
                 const response = await genAI.models.generateContent({
                     model: modelName,
                     contents,
-                    config: { systemInstruction, maxOutputTokens: MAX_OUTPUT_TOKENS }
+                    config: { systemInstruction, maxOutputTokens: MAX_OUTPUT_TOKENS, thinkingConfig: { thinkingLevel: 'LOW' } }
                 });
                 finalReply = response.text || response.candidates?.[0]?.content?.parts?.[0]?.text || null;
                 if (finalReply) { logUsage(usedModel, 'SUCCESS'); break; }

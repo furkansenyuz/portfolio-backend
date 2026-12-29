@@ -3,584 +3,225 @@
     "fullName": "Furkan Şenyüz",
     "alsoWrittenAs": [
       "Furkan Senyuz",
-      "Furkan Senyüz",
       "F. Şenyüz"
     ],
-    "title": "Civil Engineer building AI tools for contract management",
+    "title": "Project Controls & Contracts Manager | FIDIC, Planning & Claims | Building AI & RAG Systems for Construction",
+    "currentRole": "Project Controls & Contracts Manager at Taşyapı, on the Kuzmin–Sremska Rača Highway (€345M) in Serbia, since March 2024.",
+    "summary": "Civil engineer since 2016, with most of that time in planning, cost control and contracts on large highway projects. Runs payment certificates and claims on a €345M highway in Serbia. Before that, prepared tenders in 10+ countries and planned motorways in Türkiye, including the €1.14B Aydın–Denizli. Also builds AI tools that search contract letters, check payment certificates and price tenders.",
     "website": "furkansenyuz.com",
-    "currentRole": "Project Management Office Chief at Tasyapi Construction, working on the Kuzmin–Sremska Rača Highway (€345M) in Serbia since 2024.",
-    "summary": "Furkan Şenyüz is a Civil Engineer (BSc) who has worked on mega infrastructure projects across Europe, including the 1915 Çanakkale Bridge, the Northern Marmara Motorway and the Aydın-Denizli Motorway. He specializes in FIDIC contract management, claim-file preparation (EOT and cost claims), planning and cost control (Primavera P6, TILOS) and international tendering across 10+ countries. He is also a civil engineer who builds AI tools for contract management, applying Machine Learning and Python to automate construction workflows such as invoice auditing, IPC/RFI checks, tender-dossier analysis and BOQ pricing.",
-    "expertise": [
-      "FIDIC Contracts & Claims Management",
-      "Planning & Cost Control (Primavera P6, TILOS)",
-      "International Tendering & Risk Analysis",
-      "Machine Learning & Python automation",
-      "Geotechnical & Structural Engineering"
+    "linkedin": "linkedin.com/in/furkansenyuz",
+    "github": "github.com/furkansenyuz",
+    "contact": "Use the contact form or the LinkedIn link on furkansenyuz.com. The CV can be downloaded there.",
+    "languages": [
+      "Turkish (native)",
+      "English (C1)"
     ]
   },
+  "experience": [
+    {
+      "title": "Project Controls & Contracts Manager",
+      "company": "Taşyapı",
+      "project": "Kuzmin–Sremska Rača Highway (€345M)",
+      "location": "Kuzmin, Serbia",
+      "dates": "March 2024 to present",
+      "work": [
+        "Runs the payment certificates (IPC) to the client and the progress payments to subcontractors.",
+        "Prepares extension-of-time (EOT) and cost claims, backed by Primavera P6 schedules.",
+        "Handles variation orders, subcontracts and contract letters.",
+        "Reports progress to the Ministry every week and to the Engineer every month.",
+        "Automated these reports and the payment checks with AI tools built for the job."
+      ]
+    },
+    {
+      "title": "Senior Tendering & Project Controls Specialist",
+      "company": "Taşyapı",
+      "project": "Belgrade office",
+      "location": "Belgrade, Serbia",
+      "dates": "August 2021 to March 2024",
+      "work": [
+        "Prepared full tender files, from BOQ to cost estimate, for projects in 10+ countries.",
+        "Managed contract claims and administered contracts under the FIDIC Yellow Book 1999.",
+        "Managed budgets, planning and cost control, and supported the site technical offices in Serbia."
+      ]
+    },
+    {
+      "title": "Planning & Cost Control Chief",
+      "company": "Fernas",
+      "project": "Aydın–Denizli Motorway (€1.14B)",
+      "location": "Aydın, Türkiye",
+      "dates": "January to August 2021",
+      "work": [
+        "Built the TILOS master plan for all major works, including equipment and personnel.",
+        "Prepared the budget and price analyses, then tracked performance with earned value.",
+        "Set up daily and weekly reporting for the project."
+      ]
+    },
+    {
+      "title": "Technical Office Chief",
+      "company": "Limak",
+      "project": "Malkara–Çanakkale Motorway",
+      "location": "Çanakkale, Türkiye",
+      "dates": "August to November 2019",
+      "work": [
+        "Set up the technical office from scratch, with its reporting and site-tracking systems.",
+        "Created the master plan for earthworks, structures and pavement."
+      ]
+    },
+    {
+      "title": "Planning & Cost Control Engineer",
+      "company": "Limak",
+      "project": "Northern Marmara Motorway ($500M)",
+      "location": "Kocaeli, Türkiye",
+      "dates": "January 2018 to August 2019",
+      "work": [
+        "Prepared the master plan, with resource-based schedules for tunnels and prefabricated beams.",
+        "Calculated unit costs, material needs and margins in Microsoft AX (ERP).",
+        "Managed client and subcontractor payments for all steel bridges."
+      ]
+    },
+    {
+      "title": "Site Chief & Civil Engineer",
+      "company": "Mat Yapı",
+      "project": "100-unit residential project (10,000 m²)",
+      "location": "Istanbul, Türkiye",
+      "dates": "December 2016 to January 2018",
+      "work": [
+        "Ran site work, schedule and quality control, tracked with Earned Value Management (EVM).",
+        "Designed the slope stability plan for a 10 m deep excavation."
+      ]
+    }
+  ],
   "projects": [
     {
-      "key": "proj_dcc",
-      "name": "DCC — Document Intelligence Platform",
-      "cat": "ai",
-      "description": "RAG platform over ~24,000 FIDIC project letters — hybrid pgvector search, claim threading and a Gemini chat assistant. Deployed and in daily use for document control on the Kuzmin–Sremska Rača project.",
+      "name": "Document Control (DCC)",
+      "description": "Searches a highway contract archive of 31,018 PDF files, letters and their attachments. Answers questions with links to the source letters, follows the reply chain of a claim, tracks notice deadlines and drafts replies.",
       "stack": [
         "Python",
         "RAG",
-        "pgvector",
-        "Gemini"
+        "PostgreSQL (pgvector)",
+        "Claude API"
       ]
     },
     {
-      "key": "proj_invoice",
-      "name": "Invoice Audit System",
-      "cat": "ai",
-      "description": "Cross-checks supplier invoices against weighbridge and site records — flags quantity and price mismatches automatically. In daily use.",
+      "name": "Progress Reports",
+      "description": "Prepares the weekly ministry report (English and Serbian) and the monthly progress report from the inspection log, site photos and records. In regular use since summer 2026.",
       "stack": [
-        "Python",
-        "SQL"
+        "Python"
       ]
     },
     {
-      "key": "proj_ipc_rfi",
-      "name": "IPC × RFI Check",
-      "cat": "ai",
-      "description": "Validates interim payment certificate (IPC) quantities against approved RFIs before submission.",
+      "name": "Payment Certificates (IPC)",
+      "description": "Checks a certificate against the measurement books, approved inspections (RFI) and the previous certificate before submission. Live since December 2026.",
       "stack": [
         "Python",
         "Excel"
       ]
     },
     {
-      "key": "proj_tender",
-      "name": "Tender Brief Analyzer",
-      "cat": "ai",
-      "description": "Reads full tender dossiers and produces page-referenced, decision-ready participation briefs.",
+      "name": "Planning Tool",
+      "description": "Reads and writes Primavera P6 files, recalculates the critical path and draws time–distance charts.",
       "stack": [
-        "LLM",
-        "RAG"
+        "Python",
+        "Primavera P6"
       ]
     },
     {
-      "key": "proj_boq",
-      "name": "BOQ & Unit Price Analyzer",
-      "cat": "ai",
-      "description": "Automated unit-rate build-ups and BOQ pricing analysis for tender costing.",
+      "name": "BOQ and Unit Price Analysis",
+      "description": "Takes off quantities, builds up labour, plant and material rates, and prices the BOQ. Holds 406 analyses drawn from 779 price lines in five tenders.",
       "stack": [
         "Python",
         "Excel"
       ]
     },
     {
-      "key": "proj_concrete",
-      "name": "Concrete Strength Prediction",
-      "cat": "ai",
-      "description": "ML model predicting concrete compressive strength from mix design, with a TS EN 206-1 compliance layer. Live in-browser demo at furkansenyuz.com/beton-dayanimi-tahmini/demo/ plus a Medium article and public GitHub repo.",
+      "name": "Tender Radar and Briefs",
+      "description": "Scans TED, World Bank, EBRD and UK notices every day, and turns a tender file into a short brief with its entry requirements.",
       "stack": [
-        "Python",
-        "scikit-learn",
-        "SHAP"
+        "Python"
+      ]
+    },
+    {
+      "name": "Virtual Office (QubiOps)",
+      "description": "AI agents prepare the work and a person approves it. In development. qubiops.com",
+      "stack": [
+        "Python"
       ]
     }
   ],
   "education": [
     {
-      "key": "edu1",
-      "cat": "ai",
-      "company": "Stanford University (Andrew Ng)",
-      "loc": "Online",
-      "date": "2026 (Expected)",
-      "badge": "https://www.credly.com"
-    },
-    {
-      "key": "edu2",
-      "cat": "ai",
-      "company": "University of Michigan",
-      "loc": "Online",
-      "date": "Jan 2026",
-      "badge": "#"
-    },
-    {
-      "key": "edu3",
-      "cat": "civil",
-      "company": "Istanbul Technical University (ITU)",
-      "loc": "Istanbul",
-      "date": "Nov 2023",
-      "badge": null
-    },
-    {
-      "key": "edu_itu_claim",
-      "cat": "civil",
-      "company": "Istanbul Technical University (ITU)",
-      "loc": "Istanbul",
-      "date": "Apr 2023",
-      "badge": null
-    },
-    {
-      "key": "edu4",
-      "cat": "civil",
-      "company": "Grid Group / TILOS",
-      "loc": "Istanbul",
-      "date": "Feb 2019",
-      "badge": null
-    },
-    {
-      "key": "edu5",
-      "cat": "civil",
-      "company": "Akım Mühendislik (Oracle Partner)",
-      "loc": "Istanbul",
-      "date": "Jan 2018",
-      "badge": null
-    },
-    {
-      "key": "edu6",
-      "cat": "civil",
-      "company": "Leiden University",
-      "loc": "Online",
-      "date": "Certification",
-      "badge": null
-    },
-    {
-      "key": "edu_hsd",
-      "cat": "ai",
-      "company": "Türkiye AI Academy / Huawei Student Developers (HSD)",
-      "loc": "Online",
-      "date": "Aug 2026",
-      "badge": null
-    },
-    {
-      "key": "edu8",
-      "cat": "civil",
-      "company": "Mugla Sitki Kocman University",
-      "loc": "Turkey",
-      "date": "2011 – 2016",
-      "badge": null
+      "name": "BSc in Civil Engineering",
+      "from": "Muğla Sıtkı Koçman University",
+      "dates": "2011 to 2016",
+      "note": "Taught 100% in English. Graduated a semester early. Erasmus exchange in Szczecin, Poland, 2015."
     }
   ],
-  "experience": [
-    {
-      "key": "exp1",
-      "cat": "civil",
-      "company": "Tasyapi Construction",
-      "loc": "Kuzmin, Serbia",
-      "date": "2024 – Present",
-      "subtext": "Kuzmin-Sremska Raca Highway (€ 345M)"
-    },
-    {
-      "key": "exp2",
-      "cat": "civil",
-      "company": "Tasyapi Construction",
-      "loc": "Belgrade, Serbia",
-      "date": "2021 – 2024",
-      "subtext": null
-    },
-    {
-      "key": "exp3",
-      "cat": "civil",
-      "company": "Fernas Group",
-      "loc": "Aydın, Turkey",
-      "date": "Jan 2021 – Aug 2021",
-      "subtext": "Aydin-Denizli Motorway (€ 1.13B)"
-    },
-    {
-      "key": "exp4",
-      "cat": "civil",
-      "company": "Limak Group",
-      "loc": "Çanakkale, Turkey",
-      "date": "Aug 2019 – Dec 2019",
-      "subtext": "1915 Çanakkale Bridge Project"
-    },
-    {
-      "key": "exp5",
-      "cat": "civil",
-      "company": "Limak Group",
-      "loc": "Kocaeli, Turkey",
-      "date": "Jan 2018 – Aug 2019",
-      "subtext": "Northern Marmara Motorway ($500M)"
-    },
-    {
-      "key": "exp6",
-      "cat": "civil",
-      "company": "Mat Yapi Group",
-      "loc": "Istanbul, Turkey",
-      "date": "Dec 2016 – Jan 2018",
-      "subtext": null
-    }
+  "certifications": [
+    "The Arbitration of International Disputes, Leiden University, 2026",
+    "Machine Learning Specialization, DeepLearning.AI and Stanford Online, 2026",
+    "Data Science and Machine Learning Bootcamp, Türkiye AI Academy and Huawei, 2026",
+    "Artificial Intelligence and Machine Learning, YÖK Data Analysis School, 2026",
+    "Python for Everybody Specialization, University of Michigan, 2026",
+    "Project Management Expertise Certificate Program, Istanbul Technical University, 2023",
+    "International Construction Contracts and Claims Management (FIDIC), Istanbul Technical University, 2023",
+    "TILOS Linear Project Management, Grid Group, 2019",
+    "Oracle Primavera P6 Advanced Project Management, Akım Mühendislik, 2018"
   ],
-  "locations": [
-    {
-      "t": "Kuzmin",
-      "lat": 45.02,
-      "lng": 19.4,
-      "ty": "work",
-      "desc": "Tasyapi Construction"
-    },
-    {
-      "t": "Belgrade (HQ)",
-      "lat": 44.78,
-      "lng": 20.44,
-      "ty": "work",
-      "desc": "Tasyapi Construction"
-    },
-    {
-      "t": "Aydin",
-      "lat": 37.83,
-      "lng": 27.84,
-      "ty": "work",
-      "desc": "Fernas Group"
-    },
-    {
-      "t": "Canakkale",
-      "lat": 40.15,
-      "lng": 26.41,
-      "ty": "work",
-      "desc": "1915 Bridge"
-    },
-    {
-      "t": "Kocaeli",
-      "lat": 40.85,
-      "lng": 29.88,
-      "ty": "work",
-      "desc": "Northern Marmara Motorway"
-    },
-    {
-      "t": "Istanbul",
-      "lat": 41.0,
-      "lng": 28.97,
-      "ty": "work",
-      "desc": "Mat Yapi / ITU"
-    },
-    {
-      "t": "ITU",
-      "lat": 41.1,
-      "lng": 29.02,
-      "ty": "edu",
-      "desc": "Istanbul Technical University"
-    },
-    {
-      "t": "Mugla",
-      "lat": 37.21,
-      "lng": 28.36,
-      "ty": "edu",
-      "desc": "BSc Civil Engineering"
-    },
-    {
-      "t": "Poland",
-      "lat": 53.42,
-      "lng": 14.55,
-      "ty": "edu",
-      "desc": "Erasmus"
-    },
-    {
-      "t": "Stanford (Online)",
-      "lat": 37.42,
-      "lng": -122.16,
-      "ty": "edu",
-      "desc": "Andrew Ng ML"
-    },
-    {
-      "t": "Michigan (Online)",
-      "lat": 42.27,
-      "lng": -83.74,
-      "ty": "edu",
-      "desc": "Python Data Science"
-    },
-    {
-      "t": "Leiden (Online)",
-      "lat": 52.16,
-      "lng": 4.49,
-      "ty": "edu",
-      "desc": "Arbitration Cert."
-    },
-    {
-      "t": "Uzbekistan",
-      "lat": 41.37,
-      "lng": 64.58,
-      "ty": "tender",
-      "desc": "Infrastructure Tender"
-    },
-    {
-      "t": "Kazakhstan",
-      "lat": 48.01,
-      "lng": 66.92,
-      "ty": "tender",
-      "desc": "Infrastructure Tender"
-    },
-    {
-      "t": "Georgia",
-      "lat": 42.31,
-      "lng": 43.35,
-      "ty": "tender",
-      "desc": "Infrastructure Tender"
-    },
-    {
-      "t": "Romania",
-      "lat": 45.94,
-      "lng": 24.96,
-      "ty": "tender",
-      "desc": "Highway Tender"
-    },
-    {
-      "t": "Moldova",
-      "lat": 47.41,
-      "lng": 28.36,
-      "ty": "tender",
-      "desc": "Road Tender"
-    },
-    {
-      "t": "Croatia",
-      "lat": 45.1,
-      "lng": 15.2,
-      "ty": "tender",
-      "desc": "Railway Tender"
-    },
-    {
-      "t": "Bosnia",
-      "lat": 43.91,
-      "lng": 17.67,
-      "ty": "tender",
-      "desc": "Motorway Tender"
-    },
-    {
-      "t": "Montenegro",
-      "lat": 42.7,
-      "lng": 19.37,
-      "ty": "tender",
-      "desc": "Tunnel Tender"
-    },
-    {
-      "t": "Kosovo",
-      "lat": 42.6,
-      "lng": 20.9,
-      "ty": "tender",
-      "desc": "Road Tender"
-    },
-    {
-      "t": "Macedonia",
-      "lat": 41.6,
-      "lng": 21.74,
-      "ty": "tender",
-      "desc": "Highway Tender"
-    }
-  ],
-  "translations": {
-    "en": {
-      "contactBtn": "Let's Connect",
-      "heroTitle": "Civil Engineer & AI Engineer",
-      "heroSlogan": "Building the Future with <br> Concrete & Code",
-      "installBtn": "Install App",
-      "filterAll": "All",
-      "filterCivil": "Construction",
-      "filterAI": "AI & Tech",
-      "formName": "Name",
-      "formEmail": "Email",
-      "formMsg": "Message",
-      "formSend": "Send Message",
-      "formSending": "Sending...",
-      "formSuccess": "Message sent successfully! I'll reply within 24h. 🚀",
-      "formError": "Oops! Something went wrong.",
-      "cookieText": "We use cookies to analyze traffic and improve user experience.",
-      "privacyLink": "Privacy Policy",
-      "accept": "Accept",
-      "decline": "Decline",
-      "closeBtn": "Close",
-      "footerText": "Built with Concrete, Code & AI Collaboration.",
-      "repoTitle": "Repo Status",
-      "repoTextPrivate": "This repository is currently private. Please contact me for access.",
-      "repoTextPublic": "Opening repository...",
-      "privacyTitle": "Privacy Policy",
-      "privacyText": "This website uses Google Analytics 4. No PII is stored without consent.",
-      "mapTitle": "Global Experience Map",
-      "legendWork": "Work & Projects",
-      "legendEdu": "Education & Certifications",
-      "legendTender": "Tender",
-      "legendFilter": "*Use layer icon to filter",
-      "expTitle": "Professional Experience",
-      "eduTitle": "Education & Certifications",
-      "projTitle": "AI & Engineering Projects",
-      "backendNotConnected": "⚠️ Backend Not Connected: Please deploy server.js to enable AI.",
-      "skillTip1": "Automating BOQ & Cost Analysis",
-      "skillTip2": "Predictive Models for Claims",
-      "skillTip3": "Data-Driven Decision Making",
-      "skillTip4": "Mega Project Scheduling",
-      "skillTip5": "Int. Market & Risk Analysis",
-      "skillTip6": "Contract Mgmt. & Dispute Resolution",
-      "viewCode": "View Code",
-      "exp1Title": "Project Management Office Chief",
-      "exp1Desc": "<li>Managing the full IPC (Interim Payment Certificate) process and contract administration.</li><li>Developing automated claim management tools using Python.</li><li>Preparing claim files — extension-of-time (EOT) and cost claims with full substantiation.</li>",
-      "exp2Title": "Tendering & PM Specialist",
-      "exp2Desc": "<li>Prepared tenders for infrastructure projects in 10+ countries.</li><li>Managed FIDIC Yellow Book 1999 contract procedures.</li><li>Prepared claim files for FIDIC projects — EOT and cost claims.</li>",
-      "exp3Title": "Planning & Cost Control Chief",
-      "exp3Desc": "<li>Created Master Schedule using TILOS; reduced planning conflicts.</li>",
-      "exp4Title": "Technical Office Chief",
-      "exp4Desc": "<li>Established technical office standards and led earthworks planning.</li>",
-      "exp5Title": "Planning & Cost Engineer",
-      "exp5Desc": "<li>Schedule & cost analysis using Primavera P6.</li>",
-      "exp6Title": "Site Chief",
-      "exp6Desc": "<li>Managed site operations and subcontractor coordination.</li>",
-      "edu1Title": "Machine Learning Specialization",
-      "edu1Desc": "<li>Supervised Learning, Regression, Classification, Neural Networks.</li>",
-      "edu2Title": "Python for Everybody",
-      "edu2Desc": "<li>5-Course Spec: Data Structures, Web Data, SQL Databases.</li>",
-      "edu3Title": "Project Management Expertise (PMP)",
-      "edu3Desc": "<li>66-Hour comprehensive training on PMI standards and project management processes.</li>",
-      "edu_itu_claimTitle": "Int. Construction Contracts & Claims Mgmt.",
-      "edu_itu_claimDesc": "<li>Specialized program on FIDIC contracts, claims management, and dispute resolution.</li>",
-      "edu4Title": "TILOS Linear Project Management",
-      "edu4Desc": "<li>Advanced linear scheduling techniques for infrastructure projects (Highways, Pipelines).</li>",
-      "edu5Title": "Oracle Primavera P6 Advanced",
-      "edu5Desc": "<li>Advanced resource management, risk analysis, and progress tracking in Primavera P6.</li>",
-      "edu6Title": "The Arbitration of Int. Disputes",
-      "edu6Desc": "<li>International arbitration procedures and dispute resolution frameworks.</li>",
-      "edu_hsdTitle": "Data Science & Machine Learning Bootcamp",
-      "edu_hsdDesc": "<li>3-week bootcamp by Türkiye AI Academy & Huawei Student Developers: Python, data analysis (NumPy, Pandas, Matplotlib) and core ML models, completed with a published final project.</li>",
-      "edu8Title": "BSc, Civil Engineering",
-      "edu8Desc": "<li>Graduated as Honor Student with a focus on Structural and Geotechnical courses.</li>"
-    },
-    "tr": {
-      "contactBtn": "İletişime Geç",
-      "heroTitle": "İnşaat Mühendisi & Yapay Zekâ Mühendisi",
-      "heroSlogan": "Geleceği Beton ve Kod ile <br> İnşa Ediyorum",
-      "installBtn": "Uygulamayı Yükle",
-      "filterAll": "Tümü",
-      "filterCivil": "İnşaat",
-      "filterAI": "Yapay Zeka",
-      "formName": "İsim",
-      "formEmail": "E-posta",
-      "formMsg": "Mesaj",
-      "formSend": "Gönder",
-      "formSending": "Gönderiliyor...",
-      "formSuccess": "Mesaj başarıyla iletildi! 24 saat içinde döneceğim. 🚀",
-      "formError": "Bir hata oluştu.",
-      "cookieText": "Deneyimi iyileştirmek için çerez kullanıyoruz.",
-      "privacyLink": "Gizlilik Politikası",
-      "accept": "Kabul Et",
-      "decline": "Reddet",
-      "closeBtn": "Kapat",
-      "footerText": "Beton, Kod ve Yapay Zeka ile yapıldı.",
-      "repoTitle": "Repo Durumu",
-      "repoTextPrivate": "Bu depo şu an gizlidir. Erişim için iletişime geçiniz.",
-      "repoTextPublic": "Depo açılıyor...",
-      "privacyTitle": "Gizlilik Politikası",
-      "privacyText": "Ziyaretçi analizi için GA4 kullanılmaktadır. Kişisel veri saklanmaz.",
-      "mapTitle": "Global Deneyim Haritası",
-      "legendWork": "İş & Projeler",
-      "legendEdu": "Eğitim & Sertifikalar",
-      "legendTender": "İhale",
-      "legendFilter": "*Katmanlar menüsünden filtreleyin",
-      "expTitle": "Profesyonel Deneyim",
-      "eduTitle": "Eğitim & Sertifikalar",
-      "projTitle": "Yapay Zeka & Mühendislik Projeleri",
-      "backendNotConnected": "⚠️ Backend Bağlı Değil: AI için server.js'i deploy etmelisiniz.",
-      "skillTip1": "Metraj & Maliyet Analizi Otomasyonu",
-      "skillTip2": "Hak Talepleri Tahmin Modeli",
-      "skillTip3": "Veri Odaklı Karar Verme",
-      "skillTip4": "Mega Proje Planlama",
-      "skillTip5": "Uluslararası Risk Analizi",
-      "skillTip6": "Sözleşme Yönetimi (FIDIC)",
-      "viewCode": "Kodu Gör",
-      "exp1Title": "Proje Yönetim Ofisi Şefi",
-      "exp1Desc": "<li>Tüm Hakediş (IPC) süreçlerinin ve sözleşme yönetiminin yürütülmesi.</li><li>Python ile otomatik hak talebi (claim) araçlarının geliştirilmesi.</li><li>Claim dosyalarının hazırlanması — süre uzatımı (EOT) ve maliyet talepleri.</li>",
-      "exp2Title": "İhale & Proje Yönetim Uzmanı",
-      "exp2Desc": "<li>10+ ülkede altyapı projeleri için ihale hazırlığı.</li><li>FIDIC Yellow Book 1999 sözleşme yönetimi.</li><li>FIDIC projeleri için claim dosyalarının hazırlanması — süre uzatımı (EOT) ve maliyet talepleri.</li>",
-      "exp3Title": "Planlama & Maliyet Kontrol Şefi",
-      "exp3Desc": "<li>TILOS ile Master İş Programının oluşturulması.</li>",
-      "exp4Title": "Teknik Ofis Şefi",
-      "exp4Desc": "<li>Teknik ofis standartlarının kurulması ve toprak işleri planlaması.</li>",
-      "exp5Title": "Planlama & Maliyet Mühendisi",
-      "exp5Desc": "<li>Primavera P6 ile maliyet ve zaman çizelgesi analizi.</li>",
-      "exp6Title": "Şantiye Şefi",
-      "exp6Desc": "<li>Saha operasyonlarının ve taşeron koordinasyonunun yönetimi.</li>",
-      "edu1Title": "Makine Öğrenimi Uzmanlığı",
-      "edu1Desc": "<li>Gözetimli Öğrenme, Regresyon, Sınıflandırma, Sinir Ağları.</li>",
-      "edu2Title": "Herkes için Python",
-      "edu2Desc": "<li>Veri Yapıları, Web Verisi, SQL Veritabanları.</li>",
-      "edu3Title": "Proje Yönetim Uzmanlığı (PMP)",
-      "edu3Desc": "<li>PMI standartları ve proje yönetim süreçleri üzerine 66 saatlik kapsamlı eğitim.</li>",
-      "edu_itu_claimTitle": "Uluslararası İnşaat Sözleşmeleri ve Hak Talepleri",
-      "edu_itu_claimDesc": "<li>FIDIC sözleşmeleri, hak talepleri yönetimi ve uyuşmazlık çözümü üzerine uzmanlık programı.</li>",
-      "edu4Title": "TILOS Doğrusal Proje Yönetimi",
-      "edu4Desc": "<li>Altyapı projeleri (Otoyol, Boru Hattı) için ileri düzey doğrusal planlama teknikleri.</li>",
-      "edu5Title": "Oracle Primavera P6 İleri Seviye",
-      "edu5Desc": "<li>Primavera P6'da ileri kaynak yönetimi, risk analizi ve ilerleme takibi.</li>",
-      "edu6Title": "Uluslararası Tahkim",
-      "edu6Desc": "<li>Uluslararası tahkim prosedürleri ve uyuşmazlık çözüm çerçeveleri.</li>",
-      "edu_hsdTitle": "Veri Bilimi ve Makine Öğrenmesi Bootcamp",
-      "edu_hsdDesc": "<li>Türkiye Yapay Zeka Akademisi & Huawei Student Developers iş birliğiyle 3 haftalık bootcamp: Python, veri analizi (NumPy, Pandas, Matplotlib) ve temel makine öğrenmesi modelleri; yayınlanan final projesiyle tamamlandı.</li>",
-      "edu8Title": "Lisans, İnşaat Mühendisliği",
-      "edu8Desc": "<li>Yapı ve Geoteknik derslerine odaklanarak Onur Öğrencisi olarak mezuniyet.</li>"
-    },
-    "sr": {
-      "contactBtn": "Kontaktirajte Me",
-      "heroTitle": "Građevinski Inženjer & AI Inženjer",
-      "heroSlogan": "Gradimo Budućnost <br> Betonom i Kodom",
-      "installBtn": "Instaliraj Aplikaciju",
-      "filterAll": "Sve",
-      "filterCivil": "Građevina",
-      "filterAI": "AI & Tehnologija",
-      "formName": "Ime",
-      "formEmail": "E-pošta",
-      "formMsg": "Poruka",
-      "formSend": "Pošalji",
-      "formSending": "Slanje...",
-      "formSuccess": "Poruka uspešno poslata! ✅",
-      "formError": "Došlo je do greške.",
-      "cookieText": "Koristimo kolačiće za analizu saobraćaja.",
-      "privacyLink": "Politika Privatnosti",
-      "accept": "Prihvati",
-      "decline": "Odbij",
-      "closeBtn": "Zatvori",
-      "footerText": "Izgrađeno betonom, kodom i AI saradnjom.",
-      "repoTitle": "Status Repozitorijuma",
-      "repoTextPrivate": "Repozitorijum je privatan.",
-      "repoTextPublic": "Otvaranje...",
-      "privacyTitle": "Politika Privatnosti",
-      "privacyText": "Ova stranica koristi GA4 za anonimnu analitiku. Lični podaci se ne čuvaju.",
-      "mapTitle": "Mapa Globalnog Iskustva",
-      "legendWork": "Posao i Projekti",
-      "legendEdu": "Obrazovanje i Sertifikati",
-      "legendTender": "Tenderi",
-      "legendFilter": "*Filtrirajte preko menija slojeva",
-      "expTitle": "Profesionalno Iskustvo",
-      "eduTitle": "Obrazovanje i Sertifikati",
-      "projTitle": "AI i Inženjerski Projekti",
-      "skillTip1": "Automatizacija Predmera",
-      "skillTip2": "Prediktivni Modeli",
-      "skillTip3": "Odlučivanje Podacima",
-      "skillTip4": "Planiranje Mega Projekata",
-      "skillTip5": "Analiza Rizika",
-      "skillTip6": "Upravljanje Ugovorima",
-      "viewCode": "Pogledaj Kod",
-      "exp1Title": "Šef Kancelarije za Upravljanje Projektima",
-      "exp1Desc": "<li>Upravljanje privremenim situacijama (IPC) i ugovorima.</li><li>Razvoj automatizovanih alata za upravljanje odštetnim zahtevima u Python-u.</li><li>Priprema odštetnih zahteva (claim) — produženje rokova (EOT) i troškovni zahtevi.</li>",
-      "exp2Title": "Specijalista za Tendere",
-      "exp2Desc": "<li>Priprema tendera za projekte u 10+ zemalja.</li><li>Upravljanje FIDIC ugovorima.</li><li>Priprema odštetnih zahteva za FIDIC projekte — produženje rokova i troškovi.</li>",
-      "exp3Title": "Šef Planiranja i Kontrole",
-      "exp3Desc": "<li>Izrada Master Plana u TILOS-u.</li>",
-      "exp4Title": "Šef Tehničke Službe",
-      "exp4Desc": "<li>Uspostavljanje standarda tehničke službe.</li>",
-      "exp5Title": "Inženjer Planiranja",
-      "exp5Desc": "<li>Analiza troškova i vremena u Primavera P6.</li>",
-      "exp6Title": "Šef Gradilišta",
-      "exp6Desc": "<li>Upravljanje radovima i koordinacija podizvođača.</li>",
-      "edu1Title": "Specijalizacija Mašinskog Učenja",
-      "edu1Desc": "<li>Regresija, Klasifikacija, Neuralne Mreže.</li>",
-      "edu2Title": "Python za Sve",
-      "edu2Desc": "<li>Strukture Podataka, SQL Baze.</li>",
-      "edu3Title": "Ekspertiza u Upravljanju Projektima",
-      "edu3Desc": "<li>66 sati sveobuhvatne obuke o PMI standardima i procesima upravljanja projektima.</li>",
-      "edu_itu_claimTitle": "Upravljanje Ugovorima i Odštetnim Zahtevima",
-      "edu_itu_claimDesc": "<li>Specijalizovani program o FIDIC ugovorima, upravljanju potraživanjima i rešavanju sporova.</li>",
-      "edu4Title": "TILOS Linearno Planiranje",
-      "edu4Desc": "<li>Napredne tehnike linearnog planiranja za infrastrukturne projekte (Autoputevi).</li>",
-      "edu5Title": "Oracle Primavera P6 Napredni",
-      "edu5Desc": "<li>Napredno upravljanje resursima i analiza rizika u Primavera P6.</li>",
-      "edu6Title": "Međunarodna Arbitraža",
-      "edu6Desc": "<li>Postupci međunarodne arbitraže i rešavanje sporova.</li>",
-      "edu_hsdTitle": "Bootcamp — Nauka o Podacima i Mašinsko Učenje",
-      "edu_hsdDesc": "<li>Tronedeljni bootcamp (Türkiye AI Academy & Huawei Student Developers): Python, analiza podataka (NumPy, Pandas, Matplotlib) i osnovni ML modeli; završen objavljenim finalnim projektom.</li>",
-      "edu8Title": "Dipl. Građevinski Inženjer",
-      "edu8Desc": "<li>Diplomirao kao počasni student sa fokusom na strukturalne i geotehničke kurseve.</li>"
-    }
+  "countries": {
+    "projectsIn": [
+      "Serbia",
+      "Türkiye"
+    ],
+    "preparedTendersFor": [
+      "Croatia",
+      "Bosnia and Herzegovina",
+      "Montenegro",
+      "Kosovo",
+      "North Macedonia",
+      "Romania",
+      "Moldova",
+      "Georgia",
+      "Kazakhstan",
+      "Uzbekistan"
+    ]
+  },
+  "skills": {
+    "contracts": [
+      "FIDIC",
+      "EOT and cost claims",
+      "Variation orders",
+      "Subcontracts"
+    ],
+    "cost": [
+      "Payment certificates (IPC)",
+      "Budgeting",
+      "Cost control",
+      "EVM"
+    ],
+    "planning": [
+      "Primavera P6",
+      "TILOS"
+    ],
+    "tendering": [
+      "BOQ",
+      "Quantity take-off",
+      "Unit price analysis"
+    ],
+    "aiAndData": [
+      "Python",
+      "SQL",
+      "RAG",
+      "Claude API",
+      "Claude Code",
+      "Machine learning"
+    ],
+    "software": [
+      "Microsoft AX (ERP)",
+      "Excel",
+      "Power BI",
+      "AutoCAD 2D",
+      "Revit",
+      "Plaxis"
+    ]
   }
 }
