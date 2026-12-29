@@ -7,7 +7,7 @@
     ],
     "title": "Project Controls & Contracts Manager | FIDIC, Planning & Claims | Building AI & RAG Systems for Construction",
     "currentRole": "Project Controls & Contracts Manager at Taşyapı, on the Kuzmin–Sremska Rača Highway (€345M) in Serbia, since March 2024.",
-    "summary": "Civil engineer since 2016, with most of that time in planning, cost control and contracts on large highway projects. Runs payment certificates and claims on a €345M highway in Serbia. Before that, prepared tenders in 10+ countries and planned motorways in Türkiye, including the €1.14B Aydın–Denizli. Also builds AI tools that search contract letters, check payment certificates and price tenders.",
+    "summary": "Civil engineer since 2016, with most of that time in planning, cost control and contracts on large highway projects. Runs payment certificates and claims on a €345M highway in Serbia. Before that, worked on tenders in 20+ countries and planned motorways in Türkiye, including the €1.14B Aydın–Denizli. Also builds AI tools that search contract letters, check payment certificates and price tenders.",
     "website": "furkansenyuz.com",
     "linkedin": "linkedin.com/in/furkansenyuz",
     "github": "github.com/furkansenyuz",
@@ -39,7 +39,7 @@
       "location": "Belgrade, Serbia",
       "dates": "August 2021 to March 2024",
       "work": [
-        "Prepared full tender files, from BOQ to cost estimate, for projects in 10+ countries.",
+        "Worked on tenders in 20+ countries, from bid documents and BOQ to cost estimate.",
         "Managed contract claims and administered contracts under the FIDIC Yellow Book 1999.",
         "Managed budgets, planning and cost control, and supported the site technical offices in Serbia."
       ]
@@ -172,18 +172,31 @@
       "Serbia",
       "Türkiye"
     ],
-    "preparedTendersFor": [
-      "Croatia",
+    "workedOnTendersIn": [
+      "Albania",
       "Bosnia and Herzegovina",
-      "Montenegro",
+      "Cameroon",
+      "Croatia",
+      "Georgia",
+      "Iraq",
+      "Kazakhstan",
+      "Kenya",
       "Kosovo",
+      "Kyrgyzstan",
+      "Libya",
+      "Mauritius",
+      "Moldova",
+      "Montenegro",
       "North Macedonia",
       "Romania",
-      "Moldova",
-      "Georgia",
-      "Kazakhstan",
+      "Saudi Arabia",
+      "Senegal",
+      "Serbia",
+      "Slovakia",
+      "Türkiye",
       "Uzbekistan"
-    ]
+    ],
+    "tenderNote": "These are countries where Furkan worked on tenders. The work ranged from a short brief to a priced offer. Do not say that a full offer was prepared, won or built in all of them. Projects were in Serbia and Türkiye only."
   },
   "skills": {
     "contracts": [
