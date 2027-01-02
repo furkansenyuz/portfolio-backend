@@ -127,7 +127,7 @@
     },
     {
       "name": "BOQ and Unit Price Analysis",
-      "description": "Takes off quantities, builds up labour, plant and material rates, and prices the BOQ. Holds 406 analyses drawn from 779 price lines in five tenders.",
+      "description": "Takes off quantities, builds up labour, plant and material rates, and prices the BOQ. Holds 6,200+ unit price analyses.",
       "stack": [
         "Python",
         "Excel"
@@ -136,6 +136,13 @@
     {
       "name": "Tender Radar and Briefs",
       "description": "Scans TED, World Bank, EBRD and UK notices every day, and turns a tender file into a short brief with its entry requirements.",
+      "stack": [
+        "Python"
+      ]
+    },
+    {
+      "name": "Invoice and Weighbridge Check",
+      "description": "Compared 560 invoices with 3,055 weighbridge tickets, truck by truck. Finished work, no longer running.",
       "stack": [
         "Python"
       ]
